@@ -1,9 +1,9 @@
 # Contents
-## [Home][home]
-## [Algorithm][algorithm]
-## [User Guide][user guide]
-## [Quantifiers][quantifiers]
-## [FAQ][faq]
+### [Home][home]
+### [Algorithm][algorithm]
+### [User Guide][user guide]
+### [Quantifiers][quantifiers]
+### [FAQ][faq]
 
 [home]: https://github.com/moldyn/MPP/wiki
 [algorithm]: https://github.com/moldyn/MPP/wiki/The-Most-Probable-Path-(MPP)-Algorithm

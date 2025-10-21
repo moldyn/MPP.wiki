@@ -1,4 +1,4 @@
 # Contents
 * [Home][home]
 
-[home]: e
+[home]: https://github.com/moldyn/MPP/wiki

@@ -1,3 +1,4 @@
+<html>
 <style>
 .center {
   display: block;
@@ -6,6 +7,7 @@
   width: 50%;
 }
 </style>
+</html>
 
 ## Visual Quantifiers
 ### Dendrograms

@@ -1,4 +1,5 @@
 <html>
+<head>
 <style>
 .center {
   display: block;
@@ -7,9 +8,10 @@
   width: 50%;
 }
 </style>
-</html>
-
-## Visual Quantifiers
-### Dendrograms
-
+</head>
+<body>
+<h2>Visual Quantifiers</h2>
+<h3>Dendrograms</h3>
 <img src="img/dendrogram.png" alt="Sample dendrogram" width="50%" class="center">
+</body>
+</html>

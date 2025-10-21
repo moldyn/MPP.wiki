@@ -1,8 +1,8 @@
 # Contents
-## [Home][home]\
-## [Algorithm][algorithm]\
-## [User Guide][user guide]\
-## [Quantifiers][quantifiers]\
+## [Home][home]
+## [Algorithm][algorithm]
+## [User Guide][user guide]
+## [Quantifiers][quantifiers]
 ## [FAQ][faq]
 
 [home]: https://github.com/moldyn/MPP/wiki
